@@ -1,0 +1,14 @@
+:root{--ink:#2b2622;--soft:#6d625a;--paper:#fbf7ee;--line:#e4dac8;--accent:#b8432f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 -apple-system,"Hiragino Sans","Helvetica Neue",Arial,sans-serif}
+main{max-width:640px;margin:0 auto;padding:56px 22px 72px}
+header{display:flex;align-items:center;gap:18px;margin-bottom:28px}
+header img{width:76px;height:76px;border-radius:17px}
+h1,h2{font-family:ui-rounded,"Hiragino Maru Gothic ProN",-apple-system,"Hiragino Sans",sans-serif;font-weight:700;line-height:1.25;margin:0}
+h1{font-size:30px}h2{font-size:20px;margin:30px 0 6px}
+header p{margin:2px 0 0;color:var(--soft)}
+p{margin:0 0 12px}a{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:28px}
+section{padding-bottom:26px;margin-bottom:34px;border-bottom:1px solid var(--line)}
+section:last-of-type{border:0;margin:0}
+.date{color:var(--soft);font-size:15px}
